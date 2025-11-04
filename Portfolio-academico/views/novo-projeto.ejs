@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="form-container">
+    <h1>Cadastrar Novo Projeto</h1>
+    
+    <form action="/projetos" method="POST">
+      <label>Nome: <input type="text" name="nome"></label><br>
+      <label>Descrição: <input type="text" name="descricao"></label><br>
+      <label>Link: <input type="text" name="link"></label><br>
+      <button type="submit">Enviar</button>
+    </form>
+    
+    <a href="/">Voltar</a> 
+  </main>
+</body>
+</html>

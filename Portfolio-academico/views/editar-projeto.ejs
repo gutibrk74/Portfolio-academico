@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= pageTitle %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="form-container">
+    <h1>Editar dados do projeto: <%= projeto.nome %></h1>
+    
+    <form action="/projetos/<%= id %>?_method=PUT" method="POST">
+      <input type="hidden" name="_method" value="put">
+      
+      <label>Nome: <input type="text" name="nome" value="<%= projeto.nome %>"></label><br>
+      <label>Descrição: <input type="text" name="descricao" value="<%= projeto.descricao %>"></label><br>
+      <label>Link: <input type="text" name="link" value="<%= projeto.link %>"></label><br>
+      
+      <button type="submit">Atualizar</button>
+    </form>
+    
+    <a href="/">Voltar</a>
+  </main>
+</body>
+</html>
